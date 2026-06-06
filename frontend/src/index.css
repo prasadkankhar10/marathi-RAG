@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-gray-200 antialiased font-sans m-0 p-0 overflow-x-hidden;
+  }
+}
+
+@layer components {
+  /* Glassmorphism utility classes */
+  .glass-panel {
+    @apply bg-surface/60 backdrop-blur-md border border-surfaceLight/30 shadow-xl rounded-2xl;
+  }
+  
+  .glass-input {
+    @apply bg-surface/50 border border-surfaceLight/40 focus:border-primary/60 outline-none text-white rounded-xl transition-all placeholder-gray-500;
+  }
+  
+  .glass-button {
+    @apply bg-primary/20 hover:bg-primary/30 border border-primary/40 text-primary transition-all rounded-xl font-medium active:scale-95;
+  }
+  
+  .glass-button-solid {
+    @apply bg-primary hover:bg-primary/90 text-background transition-all rounded-xl font-semibold shadow-[0_0_15px_rgba(138,176,171,0.3)] active:scale-95;
+  }
+  
+  /* Scrollbar customization */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surfaceLight rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-secondary;
+  }
+}
